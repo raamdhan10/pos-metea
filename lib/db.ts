@@ -1,14 +1,17 @@
 import mysql from 'mysql2/promise';
 
-// Membuat koneksi pool agar efisien
 const dbPool = mysql.createPool({
-  host: 'localhost',
-  user: 'root', // Default Laragon
-  password: '', // Default Laragon
-  database: 'pos_umkm_teh',
-  waitForConnections: true,
-  connectionLimit: 10,
-  queueLimit: 0
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
+    port: process.env.DB_PORT ? parseInt(process.env.DB_PORT) : 26461,
+    ssl: {
+        rejectUnauthorized: false // Sangat penting agar Vercel diizinkan masuk ke Aiven
+    },
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0
 });
 
 export default dbPool;

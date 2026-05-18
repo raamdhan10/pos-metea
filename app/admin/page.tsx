@@ -62,7 +62,7 @@ export default function AdminDashboard() {
       <div className="max-w-7xl mx-auto">
         <div className="mb-10">
           <h1 className="text-3xl font-extrabold text-gray-900 tracking-tight flex items-center gap-3">
-            <TrendingUp className="w-8 h-8 text-emerald-600" /> Dashboard Admin B2B
+            <TrendingUp className="w-8 h-8 text-emerald-600" /> Dashboard Admin
           </h1>
           <p className="text-gray-500 mt-2 text-sm font-medium ml-11">Monitoring performa vendor & I/O Transaksi.</p>
         </div>
