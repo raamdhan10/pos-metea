@@ -158,13 +158,13 @@ export default function PaymentModal({ isOpen, onClose, totalAmount, onPaymentSu
               {isAdmin && (
                 <button onClick={() => setStep("process_cash")} className="w-full flex items-center gap-4 p-4 border-2 border-red-200 bg-red-50 rounded-2xl hover:border-red-400 transition-all group text-left mb-4">
                   <div className="bg-red-200 text-red-600 p-3 rounded-xl group-hover:bg-red-500 group-hover:text-white transition-all"><Camera className="w-6 h-6" /></div>
-                  <div><h4 className="font-bold text-gray-800">Deteksi Uang Kertas</h4><p className="text-xs text-red-500 font-bold">Verifikasi Visual denganComputer Vision</p></div>
+                  <div><h4 className="font-bold text-gray-800">Deteksi Uang Kertas</h4><p className="text-xs text-red-500 font-bold">Verifikasi Visual dengan Computer Vision</p></div>
                 </button>
               )}
 
               <button onClick={() => setStep("process_qris")} className="w-full flex items-center gap-4 p-4 border border-gray-200 rounded-2xl hover:border-emerald-500 hover:bg-emerald-50/40 transition-all group text-left">
                 <div className="bg-blue-100 text-blue-600 p-3 rounded-xl group-hover:bg-blue-500 group-hover:text-white transition-all"><QrCode className="w-6 h-6" /></div>
-                <div><h4 className="font-bold text-gray-800">QRIS Dinamis</h4><p className="text-xs text-gray-400">Scan QR Code Otomatis</p></div>
+                <div><h4 className="font-bold text-gray-800">QRIS</h4><p className="text-xs text-gray-400">Scan QR Code Otomatis</p></div>
               </button>
 
               <button onClick={() => setStep("process_debit")} className="w-full flex items-center gap-4 p-4 border border-gray-200 rounded-2xl hover:border-emerald-500 hover:bg-emerald-50/40 transition-all group text-left">
@@ -181,7 +181,7 @@ export default function PaymentModal({ isOpen, onClose, totalAmount, onPaymentSu
 
           {step === "process_cash" && isAdmin && (
             <div className="text-center space-y-4">
-              <h4 className="font-bold text-gray-800 text-sm uppercase tracking-wider">AI Computer Vision Model</h4>
+              <h4 className="font-bold text-gray-800 text-sm uppercase tracking-wider">Computer Vision Model</h4>
               
               <div className="w-full h-52 bg-black rounded-2xl overflow-hidden relative border-2 border-gray-200 shadow-inner">
                 <video ref={videoRef} autoPlay playsInline className="w-full h-full object-cover transform -scale-x-100" />

@@ -252,7 +252,7 @@ export default function Home() {
         onClose={() => setShowPaymentModal(false)} 
         totalAmount={cartTotal} 
         onPaymentSuccess={handleProcessPayment} 
-        userRole={user?.role} 
+        userRole={user ? user.role : ""} 
       />
       
     </div>
